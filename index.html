@@ -370,6 +370,53 @@
     html[data-theme="light"] textarea::placeholder {
       color: #7B8594 !important;
     }
+
+    /* v14.1: Universal WCAG AA+ Light-Mode Text Contrast (covers all shades & /opacity modifiers) */
+    html[data-theme="light"] [class*="text-emerald-50"],
+    html[data-theme="light"] [class*="text-emerald-100"],
+    html[data-theme="light"] [class*="text-emerald-200"],
+    html[data-theme="light"] [class*="text-emerald-300"],
+    html[data-theme="light"] [class*="text-emerald-400"],
+    html[data-theme="light"] [class*="text-teal-200"],
+    html[data-theme="light"] [class*="text-teal-300"] {
+      color: #065F46 !important;
+    }
+
+    html[data-theme="light"] [class*="text-amber-100"],
+    html[data-theme="light"] [class*="text-amber-200"],
+    html[data-theme="light"] [class*="text-amber-300"],
+    html[data-theme="light"] [class*="text-amber-400"] {
+      color: #92400E !important;
+    }
+
+    html[data-theme="light"] [class*="text-cyan-100"],
+    html[data-theme="light"] [class*="text-cyan-200"],
+    html[data-theme="light"] [class*="text-cyan-300"],
+    html[data-theme="light"] [class*="text-cyan-400"],
+    html[data-theme="light"] [class*="text-sky-200"],
+    html[data-theme="light"] [class*="text-sky-300"] {
+      color: #075985 !important;
+    }
+
+    html[data-theme="light"] [class*="text-indigo-100"],
+    html[data-theme="light"] [class*="text-indigo-200"],
+    html[data-theme="light"] [class*="text-indigo-300"],
+    html[data-theme="light"] [class*="text-indigo-400"] {
+      color: #3730A3 !important;
+    }
+
+    html[data-theme="light"] [class*="text-rose-50"],
+    html[data-theme="light"] [class*="text-rose-100"],
+    html[data-theme="light"] [class*="text-rose-200"],
+    html[data-theme="light"] [class*="text-rose-300"],
+    html[data-theme="light"] [class*="text-rose-400"] {
+      color: #9F1239 !important;
+    }
+
+    html[data-theme="light"] [class*="text-violet-300"],
+    html[data-theme="light"] [class*="text-purple-300"] {
+      color: #5B21B6 !important;
+    }
   </style>
 </head>
 <body class="min-h-screen overflow-x-hidden pb-24 sm:pb-12">
